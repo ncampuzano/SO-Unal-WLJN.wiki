@@ -38,7 +38,7 @@ Esta función devuelve **0** en caso correcto.
 
 **Bloquear\Desbloquear el Mutex**
 
-Para esta función solo se necesita la referencia de la variable global, la cual tiene el mutex inicializado.
+Para estas funciones solo se necesita la referencia de la variable global, la cual tiene el mutex inicializado.
 
 Bloquear el mutex: 
 `pthread_mutex_lock(&lock);`
@@ -47,6 +47,22 @@ Desbloquear el mutex:
 `pthread_mutex_unlock(&lock);`
 
 ## Tuberías
+
+Las tuberías son un mecanismo utilizado para la comunicación entre procesos, ya sea no emparentados o emparentados. Igualmente, es utilizada para la sincronización de procesos ya que las funciones que utiliza, tanto **read** como **wirte** , son bloqueantes. Una función bloqueante, detiene el proceso y lo deja en un estado de bloqueo, el programa se queda esperando hasta que un evento o acción, desbloquee el programa.
+
+Una tubería es bloqueada cuando:
+
+* Llama la función Write y la tubería se encuentra llena.
+* Llama la función Read y la tubería está vacía.
+
+Apoyándonos en las propiedades de la tubería crearemos una tubería inicial, y escribiremos algún dato, normalmente utilizan el carácter 'T'. Cuando un proceso entra a la sección  crítica, éste leerá la tubería sacando al carácter 'T' así, cuando el otro proceso llegue a entrar a escribir la **tubería está vacía** y no podrá continuar hasta que se llene.
+El primer proceso, luego de ejecutar su sección crítica, volverá a escribir el carácter 'T' para que los demás procesos puedan seguir.
+
+En la siguiente figura, se representa el funcionamiento de la tubería para sincronizar procesos.
+
+<p align="center">
+<img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Tueria.png"/>
+</p>
 
 
 ## Semáforos
