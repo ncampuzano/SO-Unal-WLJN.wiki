@@ -28,7 +28,13 @@ Para usar mutex, se necesitan  las siguientes librerías:
 
 Puede verse su utilización [aquí](https://github.com/ncampuzano/SO-Unal-WLJN/blob/a4d325cb1234670c9e9d9e009ab67b1dbfdd8835/All/src/server/server.h#L43)
 
+**Iniciar el mutex**
 
+Para la inicialización se necesita pasar por referencia, la variable creada previamente, y el se pasa como segundo parámetro un NULL. La utilización se puede ver [acá](https://github.com/ncampuzano/SO-Unal-WLJN/blob/a4d325cb1234670c9e9d9e009ab67b1dbfdd8835/All/src/server/main.c#L12)
+
+`pthread_mutex_init(&lock,NULL)`
+
+Esta función devuelve **0** en caso correcto.
 
 ## Tuberías
 
