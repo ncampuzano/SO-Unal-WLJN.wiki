@@ -8,4 +8,7 @@ El desarrollo del programa es hecho en el lenguaje **C**, el cual nos brinda tod
 
 Dado los requerimientos, hay que tener en cuenta que las búsquedas deben ser muy rápidas, mientras que el borrado puede ser lento. También se sabe que existen al menos 32 clientes quiénes pueden entrar a la aplicación y las historias clínicas deben mantenerse consistentes en caso de edición.
 
-Los elementos y el diseño de la aplicación serán explicados en está Wiki, donde se plasmarán todas la ideas utilizadas a lo largo del semestre.
+Los elementos y el diseño de la aplicación serán explicados en esta Wiki, donde se plasmarán todas la ideas utilizadas a lo largo del semestre.
+
+** Solución al problema de varios hilos accediendo a los mismos archivos ** <br/>
+[Sicronización de procesos](https://github.com/ncampuzano/SO-Unal-WLJN/wiki/Sincronizaci%C3%B3n-de-procesos)!
