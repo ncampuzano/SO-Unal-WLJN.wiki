@@ -135,6 +135,7 @@ Con la función OPEN el semáforo se crea:
 Como se ve en la instrucción, se guarda la referencia en la variable previamente definida. 
 
 **Función Wait y Post**
+
 Las funciones que nos permiten manejar "el color" del semáforo son las siguientes:
 
 `sem_wait(semaforo);`
