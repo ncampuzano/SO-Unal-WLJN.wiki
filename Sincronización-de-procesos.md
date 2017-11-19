@@ -98,6 +98,10 @@ De esta manera, en la sección crítica primero leemos la tubería y al finaliza
 `read(pipefd[0], &witness, sizeof(char));`<br/>
 `write(pipefd[1], &witness, sizeof(char));`
 
+Antes de terminar la ejecución del programa se debe destruir el mutex con la siguiente función
+
+`pthread_mutex_destroy(&lock);`
+
 
 ## Semáforos
 
@@ -114,3 +118,23 @@ Con la siguiente gráfica, podemos evidenciar la utilización del semáforo.
 </p>
 
 ### Utilización
+
+Para inicializar  un semáforo se necesitan las siguientes librerías:
+
+`#include <semaphore.h>`
+`#include <fcntl.h>`
+`#include <sys/stat.h>`
+
+Declarar la variable global, para poder acceder al semáforo:
+
+`sem_t *semaforo;`
+
+Con la función OPEN el semáforo se crea:
+
+`semaforo = sem_open("sema_dog", O_CREAT, 0700, NUM_HILOS);` <br/>
+Como se ve en la instrucción, se guarda la referencia en la variable previamente definida. 
+
+Para borrar el semáforo, una vez terminada su utilización se usa: 
+
+`sem_close(semaforo);`
+`sem_unlink("sema_dog");`
