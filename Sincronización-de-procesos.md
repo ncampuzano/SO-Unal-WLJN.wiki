@@ -83,10 +83,13 @@ Se deben definir una variable para guardar el **testigo** o el carácter 'T', se
 En la función **main** declararemos la tubería, de la siguiente manera:
 
 `pipe(pipefd);`<br/>
-La llenamos con un testigo, esto indicará que solo 1 proceso estará a la vez en la sección crítica. **Nota:** Si se quiere que más hilos ejecuten una sección crítica (no recomendado), se pueden escribir más testigos inicialmente.
+
+La llenamos con un testigo, esto indicará que solo 1 proceso estará a la vez en la sección crítica.
 
 `witness = 'T';`<br/>
 `write(pipefd[1],&witness, sizeof(char));`
+
+ **Nota:** Si se quiere que más hilos ejecuten una sección crítica (no recomendado), se pueden escribir más testigos inicialmente.
 
 De esta manera, en la sección crítica primero leemos la tubería y al finalizar, escribimos el testigo de nuevo.
 
