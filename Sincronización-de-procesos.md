@@ -76,9 +76,24 @@ Para la utilización de las tuberías se necesita importar las siguientes librer
 
 Se deben definir una variable para guardar el **testigo** o el carácter 'T', se debe definir un **id** para poder referirnos a la tubería y por último, se debe crear un **arreglo** de dos posiciones tipo int. 
 
-`char witness;`<br/>
+`char witness; //Testigo, acá se guardar el carácter T`<br/>
 `pid_t idPipe;`<br/>
 `int pipefd[2]; //Se utiliza la posición 0 para escribir y la 1 para leer.`<br/>
+
+En la función **main** declararemos la tubería, de la siguiente manera:
+
+`pipe(pipefd);`<br/>
+La llenamos con un testigo, esto indicará que solo 1 proceso estará a la vez en la sección crítica. **Nota:** Si se quiere que más hilos ejecuten una sección crítica (no recomendado), se pueden escribir más testigos inicialmente.
+
+`witness = 'T';`<br/>
+`write(pipefd[1],&witness, sizeof(char));`
+
+De esta manera, en la sección crítica primero leemos la tubería y al finalizar, escribimos el testigo de nuevo.
+
+**Leer\Escribir en una tubería**
+
+`read(pipefd[0], &witness, sizeof(char));`<br/>
+`write(pipefd[1], &witness, sizeof(char));`
 
 
 ## Semáforos
