@@ -100,3 +100,17 @@ De esta manera, en la sección crítica primero leemos la tubería y al finaliza
 
 
 ## Semáforos
+
+Los semáforos son un método muy parecido al método Mutex, y funcionan tal como un semáforo, pero con solo dos colores, la cuando el semáforo está en **"rojo"** los hilos no pueden pasar y cuando está en **"verde"** sí. Por defecto el semáforo se crea en **"verde"**. 
+
+El semáforo tiene 2 funciones para controlar el "color" del semáforo, la primera es `sem_wait`, la cual vuelve el semáforo de "verde" -> "rojo" y deja pasar al hilo. En caso de que esté en "rojo", se queda bloqueado hasta que vuelva a ser "verde".
+
+La segunda función es `sem_post`, la cual pasa de "rojo" -> "verde" y funciona para que los demás hilos que están esperando puedan desbloquearse. 
+
+Con la siguiente gráfica, podemos evidenciar la utilización del semáforo.
+
+<p align="center">
+<img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Semaforo.png"/>
+</p>
+
+### Utilización
