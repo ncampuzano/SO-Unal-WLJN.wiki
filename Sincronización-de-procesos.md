@@ -138,10 +138,12 @@ Como se ve en la instrucción, se guarda la referencia en la variable previament
 
 Las funciones que nos permiten manejar "el color" del semáforo son las siguientes:
 
-`sem_wait(semaforo);`
-`sem_post(semaforo);`
+`sem_wait(semaforo);`<br/>
+`sem_post(semaforo);`<br/>
+
+**Borrar el semáforo**
 
 Para borrar el semáforo, una vez terminada su utilización se usa: 
 
-`sem_close(semaforo);`
-`sem_unlink("sema_dog");`
+`sem_close(semaforo);`<br/>
+`sem_unlink("sema_dog");`<br/>
