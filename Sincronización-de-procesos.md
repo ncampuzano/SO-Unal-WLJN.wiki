@@ -16,6 +16,7 @@ El siguiente diagrama evidencia lo explicado anteriormente.
 <img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Mutex.png"/>
 </p>
 
+### Utilización
 Como es natural, el mutex se debe crear en  la función **main** para ser inicializado con una variable global, o que pueda ser accedida desde todas las funciones que se necesiten.
 
 Para usar mutex, se necesitan  las siguientes librerías:
@@ -63,6 +64,21 @@ En la siguiente figura, se representa el funcionamiento de la tubería para sinc
 <p align="center">
 <img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Tuberia.png"/>
 </p>
+
+### Utilización
+
+Para la utilización de las tuberías se necesita importar las siguientes librerías:
+
+`#include <sys/types.h>`<br/>
+`#include <unistd.h>`<br/>
+`#include <stdio.h>`<br/>
+`#include <stdlib.h>`<br/>
+
+Se deben definir una variable para guardar el **testigo** o el carácter 'T', se debe definir un **id** para poder referirnos a la tubería y por último, se debe crear un **arreglo** de dos posiciones tipo int. 
+
+`char witness;`<br/>
+`pid_t idPipe;`<br/>
+`int pipefd[2]; //Se utiliza la posición 0 para escribir y la 1 para leer.`<br/>
 
 
 ## Semáforos
