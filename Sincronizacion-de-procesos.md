@@ -61,7 +61,7 @@ El primer proceso, luego de ejecutar su sección crítica, volverá a escribir e
 En la siguiente figura, se representa el funcionamiento de la tubería para sincronizar procesos.
 
 <p align="center">
-<img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Tueria.png"/>
+<img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Tuberia.png"/>
 </p>
 
 
