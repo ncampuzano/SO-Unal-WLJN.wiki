@@ -9,7 +9,7 @@ ahora se describirá el uso que se le da la tabla hash en cada una de las funcio
 Al crear un nuevo registro se calcula el valor del hash del nombre, la función hash puede verse [aqui](https://github.com/ncampuzano/SO-Unal-WLJN/blob/a4d325cb1234670c9e9d9e009ab67b1dbfdd8835/All/src/server/hash.c#L4)
 , existen dos posibilidades:
 * La posición del arreglo allHashPets no tenga registrado un índice -1, lo que indica que no hay ninguna mascota con ese hash, en este caso se coloca en la posición del hash el número de registro nuevo, y en el registro los campos de nexpet y prevpet se guardan con valor -1 
-* La posicion del arreglo allHashPets tenga ya un registro, en este caso se reemplaza el número de registro por el del nuevo, en este caso se coloca el nuevo registro como el prevpet del registro ya existente, y en el nuevo registro se coloca como nextPet el registro antiguo, como se muestra en la imagen:
+* La posicion del arreglo allHashPets tenga ya un registro, en este caso se reemplaza el número de registro por el del nuevo, ademas de el nuevo registro como el prevpet del registro ya existente, y en el antiguo registro se coloca como nextPet el registro nuevo, como se muestra en la imagen:
 
 <p align="center">
 <img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Ejemplo 5.JPG"/>
