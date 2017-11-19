@@ -36,6 +36,16 @@ Para la inicialización se necesita pasar por referencia, la variable creada pre
 
 Esta función devuelve **0** en caso correcto.
 
+**Bloquear\Desbloquear el Mutex**
+
+Para esta función solo se necesita la referencia de la variable global, la cual tiene el mutex inicializado.
+
+Bloquear el mutex: 
+`pthread_mutex_lock(&lock);`
+
+Desbloquear el mutex: 
+`pthread_mutex_unlock(&lock);`
+
 ## Tuberías
 
 
