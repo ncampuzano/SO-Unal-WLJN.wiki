@@ -13,9 +13,29 @@ Al crear un nuevo registro se calcula el valor del hash del nombre, la funcion h
 
 # Borrar Mascota
 
-Al borrar una mascota se tienen que actualizar los registros afectados en la tabla hash correspondiente, la funcion puede verse [aqui](https://github.com/ncampuzano/SO-Unal-WLJN/blob/a4d325cb1234670c9e9d9e009ab67b1dbfdd8835/All/src/server/removePet.c#L4), existen cuartro posibles escenarios al borrar una mascota:
+Al borrar una mascota se tienen que actualizar los registros afectados en la tabla hash correspondiente, la funcion puede verse [aqui](https://github.com/ncampuzano/SO-Unal-WLJN/blob/a4d325cb1234670c9e9d9e009ab67b1dbfdd8835/All/src/server/removePet.c#L4), existen cuartro posibles escenarios al borrar una mascota, En los ejemplos borramos un registro con id 57 que cumple con el escenario correspondiente:
 * El registro es la cabeza de la lista y no existen mas registros con un mismo valor hash, en este caso la posicion del arreglo allHashPets se sobreescribe con un -1.
+
+<p align="center">
+<img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Ejemplo 1.png"/>
+</p>
+
 * El registro es la cabeza de la lista por tanto no tiene un prevPet, pero tiene un nextPet, asi que al eliminar el resgistro el siguiente pasa a ser la cabeza y se actualiza el campo prevPet de este registro a -1 y se actualiza la tabla hash
+
+<p align="center">
+<img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Ejemplo 3.png"/>
+</p>
+
 * El registro no es la cabeza de la lista ni tiene nextPet, con lo cual se actualiza el registro al que apunta el prevPet del registro a borrar, se cambia su nextPet a -1.
+
+<p align="center">
+<img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Ejemplo 2.png"/>
+</p>
+
 * El registro tiene tanto un nextPet como un prevPet, en este caso los registros a los que apuntan se enlazan como se muestra en la imagen:
+
+<p align="center">
+<img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Ejemplo 4.png"/>
+</p>
+
 
