@@ -11,4 +11,4 @@ Dado los requerimientos, hay que tener en cuenta que las búsquedas deben ser mu
 Los elementos y el diseño de la aplicación serán explicados en esta Wiki, donde se plasmarán todas la ideas utilizadas a lo largo del semestre.
 
 **Solución al problema de varios hilos accediendo a los mismos archivos** <br/>
-   [Sicronización de procesos](https://github.com/ncampuzano/SO-Unal-WLJN/wiki/Sincronizaci%C3%B3n-de-procesos)
+&nsp;&nsp;&nsp;&nsp;&nsp;[Sicronización de procesos](https://github.com/ncampuzano/SO-Unal-WLJN/wiki/Sincronizaci%C3%B3n-de-procesos)
