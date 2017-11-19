@@ -121,9 +121,9 @@ Con la siguiente gráfica, podemos evidenciar la utilización del semáforo.
 
 Para inicializar  un semáforo se necesitan las siguientes librerías:
 
-`#include <semaphore.h>`
-`#include <fcntl.h>`
-`#include <sys/stat.h>`
+`#include <semaphore.h>`<br/>
+`#include <fcntl.h>`<br/>
+`#include <sys/stat.h>`<br/>
 
 Declarar la variable global, para poder acceder al semáforo:
 
@@ -133,6 +133,12 @@ Con la función OPEN el semáforo se crea:
 
 `semaforo = sem_open("sema_dog", O_CREAT, 0700, NUM_HILOS);` <br/>
 Como se ve en la instrucción, se guarda la referencia en la variable previamente definida. 
+
+**Función Wait y Post**
+Las funciones que nos permiten manejar "el color" del semáforo son las siguientes:
+
+`sem_wait(semaforo);`
+`sem_post(semaforo);`
 
 Para borrar el semáforo, una vez terminada su utilización se usa: 
 
