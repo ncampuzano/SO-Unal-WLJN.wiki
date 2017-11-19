@@ -38,4 +38,5 @@ Al borrar una mascota se tienen que actualizar los registros afectados en la tab
 <img src  ="https://github.com/ncampuzano/SO-Unal-WLJN/blob/master/Documentacion/Ejemplo 4.JPG"/>
 </p>
 
-
+## Buscar mascota
+Al buscar una resgistro, a la cadena a buscar se le aplica la funcion hash para poder reducir el espacio de busqueda, luego se recorre la lista que este asignada al valor del hash por coincidencias en el nombre, la funcion puede verse  [aqui](https://github.com/ncampuzano/SO-Unal-WLJN/blob/a4d325cb1234670c9e9d9e009ab67b1dbfdd8835/All/src/server/findPet.c#L4)
