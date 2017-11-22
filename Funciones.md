@@ -1,6 +1,6 @@
 # Introducción
 
-Las 5 funciones básicas, que forman cada acción posible son, insertar una mascota, leer una mascota, leer su historia clínica, borrar una mascota y buscar una mascota por su nombre. Estas funciones serán detalladas con un diagrama de bloques y comunicaciones.
+Las 5 funciones básicas que forman las acciones posible son: insertar una mascota, leer una mascota, leer su historia clínica, borrar una mascota y buscar una mascota por su nombre. Estas funciones serán detalladas con un diagrama de bloques y comunicaciones que describe el paso de mensajes entre cliente y servidor.
 
 Al final, se hará hincapié en cómo el servidor puede trabajar con diferentes clientes al mismo tiempo.
 
