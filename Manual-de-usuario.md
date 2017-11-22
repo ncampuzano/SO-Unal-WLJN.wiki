@@ -1,8 +1,3 @@
-**Manual de Usuario Practica 2**
-
-Juan Manuel Alvarez
-Nicolás Campuzano
-
 #  Cliente
 
 El cliente debería iniciarse pasando como argumento la **IPv4** del servidor al cual desea comunicarse. El cliente selecciona la opción que desea realizar insertando un numero entre una lista que se despliega al inicializarse el programa. Desde la perspectiva del cliente, la primera mascota está determinada por el índice &#39;1&#39;, con capacidad para mascotas tanta como permita el disco duro del servidor.
