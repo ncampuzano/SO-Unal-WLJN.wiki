@@ -1,6 +1,6 @@
 # Introducción
 
-En el presente documento, se pasarán por cada una de las funciones que utilizan tanto el cliente como el servidor para su funcionamiento. Las 5 funciones básicas, que forman cada acción posible en el documento son, insertar una mascota, leer una mascota, leer su historia clínica, borrar una mascota y buscar una mascota por su nombre. Estas funciones serán detalladas con un diagrama de bloques y comunicaciones.
+Las 5 funciones básicas, que forman cada acción posible son, insertar una mascota, leer una mascota, leer su historia clínica, borrar una mascota y buscar una mascota por su nombre. Estas funciones serán detalladas con un diagrama de bloques y comunicaciones.
 
 Al final, se hará hincapié en cómo el servidor puede trabajar con diferentes clientes al mismo tiempo.
 
@@ -118,7 +118,7 @@ El servidor comienza el procesamiento de esta función luego que reciba un reque
 
 Para que múltiples clientes funcionen el servidor cada vez que la función **accept** se ejecute, creará un nuevo hilo, el cual tendrá la información del cliente. La máxima capacidad de clientes en este momento son 8 para 8 hilos del procesador. Al final se recorren por los 8 hilos haciendo un **join** de ellos, con lo cual se busca esperar a que terminen antes de que el programa cierre.
 
-Por otro lado, cada función que utilice archivos o recursos críticos del programa tiene bloqueado a través de mutex la ejecución de los otros hilos.
+Por otro lado, cada función que utilice archivos o recursos críticos del programa tiene bloqueado a través de mutex la ejecución de los otros hilos, leer mas en [[Sincronización de procesos]]
 
 # Generación de Logs
 
