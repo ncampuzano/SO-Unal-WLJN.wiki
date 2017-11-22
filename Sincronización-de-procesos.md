@@ -49,7 +49,7 @@ Desbloquear el mutex:
 
 ## Tuberías
 
-Las tuberías son un mecanismo utilizado para la comunicación entre procesos, ya sea no emparentados o emparentados. Igualmente, es utilizada para la sincronización de procesos ya que las funciones que utiliza, tanto **read** como **wirte** , son bloqueantes. Una función bloqueante, detiene el proceso y lo deja en un estado de bloqueo, el programa se queda esperando hasta que un evento o acción, desbloquee el programa.
+Las tuberías son un mecanismo utilizado para la comunicación entre procesos, ya sea no emparentados o emparentados. Igualmente, es utilizada para la sincronización de procesos ya que las funciones que utiliza, tanto **read** como **write** , son bloqueantes. Una función bloqueante, detiene el proceso y lo deja en un estado de bloqueo, el programa se queda esperando hasta que un evento o acción, desbloquee el programa.
 
 Una tubería es bloqueada cuando:
 
@@ -131,7 +131,7 @@ Declarar la variable global, para poder acceder al semáforo:
 
 Con la función OPEN el semáforo se crea:
 
-`semaforo = sem_open("sema_dog", O_CREAT, 0700, NUM_HILOS);` <br/>
+`semaforo = sem_open("sema_dog", O_CREAT, 0700, 1);` <br/>
 Como se ve en la instrucción, se guarda la referencia en la variable previamente definida. 
 
 **Función Wait y Post**
@@ -147,3 +147,7 @@ Para borrar el semáforo, una vez terminada su utilización se usa:
 
 `sem_close(semaforo);`<br/>
 `sem_unlink("sema_dog");`<br/>
+
+**Aclaración**
+
+Acabe aclarar que la analogía del color es para un mejor entendimiento del funcionamiento de los semáforos, sin embargo, estos funcionan es con incremento y decremento de una variable quién controla la cantidad de hilos que pueden ingresar a las zonas críticas del sistema. Cuando se quiere aceptar más de un hilo, la variable se incrementa o decrementa, hasta el tope que hemos puesto inicializado en el cuarto parámetro del semáforo.
