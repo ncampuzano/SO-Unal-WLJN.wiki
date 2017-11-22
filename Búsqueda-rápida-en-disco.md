@@ -6,7 +6,7 @@ ahora se describirá el uso que se le da la tabla hash en cada una de las funcio
 
 ## Crear Mascota
 
-Al crear un nuevo registro se calcula el valor del hash del nombre, la función hash puede verse [aqui](https://github.com/ncampuzano/SO-Unal-WLJN/blob/a4d325cb1234670c9e9d9e009ab67b1dbfdd8835/All/src/server/hash.c#L4)
+Al crear un nuevo registro se calcula el valor del hash del nombre, la función hash puede verse [aqui](https://github.com/ncampuzano/SO-Unal-WLJN/blob/ea96ac1dbfa2a2c47f5b9095e6e1428bb6a05a4f/src/server/createPet.c#L4)
 , existen dos posibilidades:
 * La posición del arreglo allHashPets no tenga registrado un índice -1, lo que indica que no hay ninguna mascota con ese hash, en este caso se coloca en la posición del hash el número de registro nuevo, y en el registro los campos de nexpet y prevpet se guardan con valor -1 
 * La posicion del arreglo allHashPets tenga ya un registro, en este caso se reemplaza el número de registro por el del nuevo, ademas de el nuevo registro como el prevpet del registro ya existente, y en el antiguo registro se coloca como nextPet el registro nuevo, como se muestra en la imagen:
@@ -44,4 +44,4 @@ Al borrar una mascota se tienen que actualizar los registros afectados en la tab
 </p>
 
 ## Buscar mascota
-Al buscar un registro, a la cadena a buscar se le aplica la función hash para poder reducir el espacio de búsqueda, luego se recorre la lista que este asignada al valor del hash por coincidencias en el nombre, la función puede verse  [aqui](https://github.com/ncampuzano/SO-Unal-WLJN/blob/a4d325cb1234670c9e9d9e009ab67b1dbfdd8835/All/src/server/findPet.c#L4)
+Al buscar un registro, a la cadena a buscar se le aplica la función hash para poder reducir el espacio de búsqueda, luego se recorre la lista que este asignada al valor del hash por coincidencias en el nombre, la función puede verse  [aqui](https://github.com/ncampuzano/SO-Unal-WLJN/blob/ea96ac1dbfa2a2c47f5b9095e6e1428bb6a05a4f/src/server/findPet.c#L4)
