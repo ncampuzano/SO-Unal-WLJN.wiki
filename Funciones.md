@@ -1,9 +1,13 @@
 **Documentación Practica 2**
 
 Juan Manuel Alvarez
+
 Nicolás Campuzano
+
 Luis Fernando Castro
+
 Wilson Andres Piravaguen
+
 
 # Introducción
 
